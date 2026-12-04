@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Sayed Basil — Second-Year Computer Engineering Student skilled in HTML, CSS, Java, Python, DSA, and Leadership."
+  />
+  <title>Sayed Basil | Computer Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Sayed Basil home">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text">Sayed Basil</span>
+      </a>
+
+      <div class="nav-controls">
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to light theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero-title">Sayed Basil</h1>
+          <p class="hero-subtitle">Second-Year Computer Engineering Student</p>
+          <p class="hero-description">
+            Building a strong foundation in web development, core programming, and Data
+            Structures &amp; Algorithms while leading collaborative student initiatives.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Get in Touch</a>
+            <a class="btn btn-secondary" href="#skills">Explore Skills</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Developer profile summary">
+          <div class="code-card-header">
+            <span class="dot dot-red" aria-hidden="true"></span>
+            <span class="dot dot-amber" aria-hidden="true"></span>
+            <span class="dot dot-green" aria-hidden="true"></span>
+            <span class="code-card-title">profile.json</span>
+          </div>
+          <pre class="code-block"><code>{
+  "name": "Sayed Basil",
+  "degree": "B.E. Computer Engineering",
+  "year": "2nd Year",
+  "languages": ["HTML", "CSS", "Java", "Python"],
+  "focus": ["DSA", "Web Basics", "Leadership"],
+  "status": "Open to learning &amp; collaboration"
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Get to know me</p>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm <strong>Sayed Basil</strong>, a dedicated second-year Computer Engineering
+              student passionate about understanding how software works from the ground up.
+              I enjoy turning ideas into clean, structured web pages and strengthening my
+              problem-solving mindset through Data Structures and Algorithms.
+            </p>
+            <p>
+              Alongside technical coursework in <strong>Java</strong>, <strong>Python</strong>,
+              <strong>HTML</strong>, and <strong>CSS</strong>, I value teamwork and clear
+              communication—taking initiative in group projects and helping peers stay
+              organized and motivated.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <article class="highlight-card">
+              <h3>Academic Focus</h3>
+              <p>Second-year Computer Engineering student building strong CS fundamentals.</p>
+            </article>
+            <article class="highlight-card">
+              <h3>Problem Solving</h3>
+              <p>Practicing Data Structures &amp; Algorithms with Java and Python.</p>
+            </article>
+            <article class="highlight-card">
+              <h3>Leadership</h3>
+              <p>Coordinating teams, guiding peers, and driving collaborative goals.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What I bring</p>
+          <h2>Skills &amp; Strengths</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Web Fundamentals</h3>
+            </div>
+            <p class="skill-summary">
+              Creating semantic, accessible, and responsive web layouts from scratch.
+            </p>
+            <ul class="skill-tags" aria-label="Web fundamental skills">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Responsive Design</li>
+              <li>Flexbox &amp; Grid</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">{ }</span>
+              <h3>Programming &amp; Logic</h3>
+            </div>
+            <p class="skill-summary">
+              Writing clean code and solving algorithmic challenges with core languages.
+            </p>
+            <ul class="skill-tags" aria-label="Programming and logic skills">
+              <li>Java</li>
+              <li>Python</li>
+              <li>DSA</li>
+              <li>Problem Solving</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">★</span>
+              <h3>Leadership &amp; Soft Skills</h3>
+            </div>
+            <p class="skill-summary">
+              Organizing team workflows, mentoring peers, and communicating clearly.
+            </p>
+            <ul class="skill-tags" aria-label="Leadership and soft skills">
+              <li>Leadership</li>
+              <li>Team Collaboration</li>
+              <li>Communication</li>
+              <li>Time Management</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Let's connect</p>
+          <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Start a conversation</h3>
+            <p>
+              Whether it's a study group, a beginner-friendly coding project, or an
+              opportunity to learn and collaborate, feel free to send a message.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Name</span>
+                <span>Sayed Basil</span>
+              </li>
+              <li>
+                <span class="contact-label">Role</span>
+                <span>2nd Year Computer Engineering Student</span>
+              </li>
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:sayedbasil@example.com">sayedbasil@example.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                autocomplete="name"
+                required
+              />
+              <small class="field-error" id="name-error" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <small class="field-error" id="email-error" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <small class="field-error" id="message-error" aria-live="polite"></small>
+            </div>
+
+            <button class="btn btn-primary btn-full" type="submit">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Sayed Basil. All rights reserved.</p>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
